@@ -1,0 +1,11 @@
+eclipse.preferences.version=1
+encoding//src/client/LoginScene.java=UTF-8
+encoding//src/client/MailClient.java=UTF-8
+encoding//src/client/MailScene.java=UTF-8
+encoding//src/client/TestMailClient.java=UTF-8
+encoding//src/models/DbHelper.java=UTF-8
+encoding//src/models/DbHelper2.java=UTF-8
+encoding//src/models/TestDb.java=UTF-8
+encoding//src/server/AdminDashboard.java=UTF-8
+encoding//src/server/MailServer.java=UTF-8
+encoding/<project>=windows-1252
